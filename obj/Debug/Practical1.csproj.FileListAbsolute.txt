@@ -1,0 +1,8 @@
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\bin\Debug\Practical1.exe.config
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\bin\Debug\Practical1.exe
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\bin\Debug\Practical1.pdb
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\obj\Debug\Practical1.csproj.AssemblyReference.cache
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\obj\Debug\Practical1.csproj.CoreCompileInputs.cache
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\obj\Debug\Practical1.exe
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\obj\Debug\Practical1.pdb
+C:\Users\Vishal Kantariya\Documents\NET Practical\Practical1\Practical1\Practical1\obj\Debug\Practical1.exe.config
